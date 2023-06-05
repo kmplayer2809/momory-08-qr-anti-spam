@@ -25,3 +25,7 @@ final class Registration
         return new Merchant('M' . substr(hash('sha1', $form['tax_code']), 0, 8), trim($form['business_name']));
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm hạn mức nhận tiền theo ngày
