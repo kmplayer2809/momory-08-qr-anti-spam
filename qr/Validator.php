@@ -38,3 +38,4 @@ final class Validator
 // == ghi chú thay đổi ==
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Sửa thứ tự trường trong chuỗi QR
+// - Báo lỗi rõ hơn khi thiếu cấu hình QR
