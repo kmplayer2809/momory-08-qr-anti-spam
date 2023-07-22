@@ -29,3 +29,4 @@ final class Registration
 
 // == ghi chú thay đổi ==
 // - Thêm hạn mức nhận tiền theo ngày
+// - Kiểm tra email liên hệ khi đăng ký
