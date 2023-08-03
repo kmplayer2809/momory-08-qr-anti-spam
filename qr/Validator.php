@@ -39,3 +39,4 @@ final class Validator
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Sửa thứ tự trường trong chuỗi QR
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
+// - Dùng hash_equals khi so chữ ký
