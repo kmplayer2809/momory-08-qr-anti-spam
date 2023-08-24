@@ -40,3 +40,4 @@ final class Validator
 // - Sửa thứ tự trường trong chuỗi QR
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Dùng hash_equals khi so chữ ký
+// - Thêm kiểu trả về cho Generator
