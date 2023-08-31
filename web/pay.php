@@ -27,3 +27,7 @@ echo <<<HTML
 </body>
 </html>
 HTML;
+
+
+// == ghi chú thay đổi ==
+// - Thêm alt cho ảnh QR
