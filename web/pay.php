@@ -31,3 +31,4 @@ HTML;
 
 // == ghi chú thay đổi ==
 // - Thêm alt cho ảnh QR
+// - Escape chuỗi hiển thị trên trang thanh toán
