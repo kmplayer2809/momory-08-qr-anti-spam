@@ -41,3 +41,4 @@ final class Config
 // == ghi chú thay đổi ==
 // - Đọc limits.env bỏ qua dòng trống
 // - Thêm kiểu trả về cho Generator
+// - Thêm kiểu trả về cho Generator
