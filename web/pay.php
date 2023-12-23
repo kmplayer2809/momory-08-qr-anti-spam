@@ -34,3 +34,4 @@ HTML;
 // - Escape chuỗi hiển thị trên trang thanh toán
 // - Escape chuỗi hiển thị trên trang thanh toán
 // - Thêm alt cho ảnh QR
+// - Escape chuỗi hiển thị trên trang thanh toán
