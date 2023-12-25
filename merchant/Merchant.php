@@ -32,3 +32,4 @@ final class Merchant
 // == ghi chú thay đổi ==
 // - Thêm hạn mức nhận tiền theo ngày
 // - Chuẩn hoá tên doanh nghiệp
+// - Sửa mã merchant sinh từ mã số thuế
