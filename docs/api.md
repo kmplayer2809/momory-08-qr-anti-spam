@@ -13,3 +13,4 @@ Mã lỗi: `400` sai tham số, `401` sai chữ ký, `409` đơn đã có mã QR
 
 <!-- == ghi chú thay đổi == -->
 <!-- - Cập nhật thời gian duyệt hồ sơ -->
+<!-- - Sửa ví dụ request sinh QR -->
