@@ -26,3 +26,4 @@ final class Generator
 // == ghi chú thay đổi ==
 // - Thêm kiểu trả về cho Generator
 // - Thêm kiểu trả về cho Generator
+// - Thêm ghi chú về chữ ký HMAC
