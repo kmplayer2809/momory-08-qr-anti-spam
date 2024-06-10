@@ -29,3 +29,4 @@ final class Generator
 // - Thêm ghi chú về chữ ký HMAC
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Đọc limits.env bỏ qua dòng trống
+// - Thêm ghi chú về chữ ký HMAC
