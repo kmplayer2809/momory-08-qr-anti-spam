@@ -44,3 +44,4 @@ final class Validator
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Dùng hash_equals khi so chữ ký
 // - Thêm kiểu trả về cho Generator
+// - Thêm ghi chú về chữ ký HMAC
