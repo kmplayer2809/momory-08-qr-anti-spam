@@ -31,3 +31,4 @@ final class Generator
 // - Đọc limits.env bỏ qua dòng trống
 // - Thêm ghi chú về chữ ký HMAC
 // - Dùng hash_equals khi so chữ ký
+// - Báo lỗi rõ hơn khi thiếu cấu hình QR
