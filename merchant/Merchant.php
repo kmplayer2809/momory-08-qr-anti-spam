@@ -42,3 +42,4 @@ final class Merchant
 // - Chuẩn hoá tên doanh nghiệp
 // - Chuẩn hoá tên doanh nghiệp
 // - Kiểm tra email liên hệ khi đăng ký
+// - Sửa mã merchant sinh từ mã số thuế
