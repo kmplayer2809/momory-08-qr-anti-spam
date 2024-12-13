@@ -45,3 +45,4 @@ final class Validator
 // - Dùng hash_equals khi so chữ ký
 // - Thêm kiểu trả về cho Generator
 // - Thêm ghi chú về chữ ký HMAC
+// - Thêm ghi chú về chữ ký HMAC
