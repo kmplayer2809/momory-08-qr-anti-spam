@@ -46,3 +46,4 @@ final class Validator
 // - Thêm kiểu trả về cho Generator
 // - Thêm ghi chú về chữ ký HMAC
 // - Thêm ghi chú về chữ ký HMAC
+// - Đọc limits.env bỏ qua dòng trống
